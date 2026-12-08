@@ -54,3 +54,13 @@ print(df[(df["Department"] == "CSE") & (df["Marks"] > 80)])
 print("\nStudents with attendance below 75:")
 print(df[df["Attendance"] < 75])
 
+# 6. Reading a CSV file
+
+df = pd.read_csv("student_dataset.csv")
+
+print("\nReading data from CSV:")
+print(df)
+
+# Filtering data from CSV
+print("\nStudents scoring above 80:")
+print(df[df["Marks"] > 80])
