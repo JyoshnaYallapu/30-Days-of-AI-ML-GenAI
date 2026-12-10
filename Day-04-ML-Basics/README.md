@@ -14,9 +14,8 @@
 Shows how a dataset is separated into training and testing data, keeping features and labels aligned.
 
 ![Dataset Splitting](mermaid-diagram.png)
-.png)
 
 ### 2. Scikit-learn Overview
 Shows some common Scikit-learn tasks, such as classification, regression, data splitting and model evaluation.
-
+![Scikit-learn Overview](<mermaid-diagram (1).png>)
 
